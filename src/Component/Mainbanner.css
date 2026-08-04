@@ -1,0 +1,440 @@
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  marginTop: 14px;
+  width: 100%;
+  background: #0d7a93;
+  background: linear-gradient(155deg, #0d7a93 0%, #0a6a80 55%, #095c70 100%);
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(76px, 9vw, 104px) clamp(16px, 4vw, 40px) clamp(56px, 7vw, 84px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 4vw, 2rem);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1.05fr 0.95fr;
+    padding-top: 96px;
+    padding-bottom: 88px;
+  }
+}
+
+/* ===== Left column ===== */
+.hero-left {
+  position: relative;
+  z-index: 10;
+  order: 2;
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-left {
+    order: 1;
+    text-align: left;
+  }
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 1.1rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-eyebrow {
+    justify-content: flex-start;
+  }
+}
+
+.hero-eyebrow-bar {
+  width: 6px;
+  height: 22px;
+  border-radius: 2px;
+  background: #0ea5e9; /* sky blue */
+  flex-shrink: 0;
+}
+
+.hero-eyebrow-text {
+  font-size: clamp(0.68rem, 1.3vw, 0.82rem);
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+
+/* Decorative accent dot (top area, like reference image) */
+.hero-dot {
+  position: absolute;
+  top: -0.5rem;
+  left: 62%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e8b923; /* gold */
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .hero-dot {
+    display: block;
+  }
+}
+
+.hero-title {
+  font-size: clamp(1.35rem, 3.8vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+  color: white;
+  margin-bottom: clamp(0.75rem, 2vw, 1.15rem);
+}
+
+.hero-title-accent {
+  color: #e8b923; /* gold */
+}
+
+.hero-description {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: clamp(0.8rem, 1.3vw, 0.92rem);
+  line-height: 1.65;
+  margin: 0 auto clamp(1.1rem, 3vw, 1.6rem);
+  max-width: 34rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-description {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+  }
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 2vw, 1rem);
+}
+
+@media (min-width: 1024px) {
+  .hero-actions {
+    justify-content: flex-start;
+  }
+}
+
+.btn {
+  padding: clamp(0.65rem, 1.6vw, 0.85rem) clamp(1.2rem, 3.2vw, 1.85rem);
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: clamp(0.78rem, 1.3vw, 0.88rem);
+  cursor: pointer;
+  border: none;
+  transition: all 0.25s ease;
+  line-height: 1;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+}
+
+.btn-primary {
+  color: #0f172a;
+  background: #e8b923; /* gold */
+  box-shadow: 0 10px 20px -8px rgba(232, 185, 35, 0.45);
+}
+
+.btn-primary:hover {
+  background: #c9960c; /* deeper gold */
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  color: #ffffff;
+  background: #0ea5e9; /* sky blue */
+  box-shadow: 0 10px 20px -8px rgba(14, 165, 233, 0.4);
+}
+
+.btn-outline:hover {
+  background: #0284c7; /* deeper sky blue */
+  transform: translateY(-2px);
+}
+
+/* ===== Right column / image ===== */
+.hero-right {
+  position: relative;
+  order: 1;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-right {
+    order: 2;
+  }
+}
+
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 90%;
+  height: 90%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #e0f4fd, #ffffff 60%, #ffffff);
+  filter: blur(30px);
+}
+
+.hero-image-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 1rem;
+  /* box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.35); */
+}
+
+/* Floating badges */
+.badge {
+  position: absolute;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: clamp(0.62rem, 1.8vw, 0.9rem);
+  font-weight: 600;
+  padding: clamp(0.4rem, 1.4vw, 0.55rem) clamp(0.6rem, 2vw, 0.9rem);
+  border-radius: 999px;
+  box-shadow: 0 10px 20px -6px rgba(15, 23, 42, 0.15);
+  white-space: nowrap;
+  z-index: 20;
+}
+
+.badge-it {
+  top: 22%;
+  left: 0;
+  background: #0ea5e9; /* sky blue */
+  color: #ffffff;
+}
+
+@media (min-width: 480px) {
+  .badge-it {
+    left: -0.5rem;
+  }
+}
+
+@media (min-width: 640px) {
+  .badge-it {
+    top: 28%;
+    left: -1.5rem;
+  }
+}
+
+.badge-mech {
+  top: 50%;
+  right: 0;
+  background: #e8b923; /* gold */
+  color: #0f172a;
+}
+
+@media (min-width: 480px) {
+  .badge-mech {
+    right: -0.5rem;
+  }
+}
+
+@media (min-width: 640px) {
+  .badge-mech {
+    top: 52%;
+    right: -1.5rem;
+  }
+}
+
+.badge-digital {
+  bottom: 4%;
+  left: 0;
+  background: #ffffff;
+  color: #0ea5e9;
+  border: 1.5px solid #0ea5e9;
+}
+
+@media (min-width: 480px) {
+  .badge-digital {
+    left: -0.5rem;
+  }
+}
+
+@media (min-width: 640px) {
+  .badge-digital {
+    bottom: 6%;
+    left: -1rem;
+  }
+}
+
+/* On very small screens the badges can crowd the image — shrink further so
+   nothing spills outside the viewport. */
+@media (max-width: 380px) {
+  .hero-image-wrap {
+    max-width: 92vw;
+  }
+  .badge {
+    font-size: 0.58rem;
+    padding: 0.35rem 0.55rem;
+  }
+}
+
+/* ===== Contact us floating button ===== */
+.hero-contact {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .hero-contact {
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+}
+
+.hero-contact-label {
+  display: none;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 10px 20px -6px rgba(15, 23, 42, 0.15);
+}
+
+@media (min-width: 640px) {
+  .hero-contact-label {
+    display: inline-block;
+  }
+}
+
+.hero-contact-btn {
+  width: clamp(44px, 10vw, 48px);
+  height: clamp(44px, 10vw, 48px);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: #0ea5e9; /* sky blue */
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 20px -6px rgba(14, 165, 233, 0.4);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.hero-contact-btn:hover {
+  transform: scale(1.06);
+  background: #0284c7;
+}
+
+/* ===== Stats Section ===== */
+/* The hero has extra bottom padding baked in (see .hero-container) so this
+   card has room to overlap upward and appear to "hang" off the banner. */
+.stats-section {
+  position: relative;
+  z-index: 20;
+  /* margin: clamp(-70px, -9vw, -50px) clamp(16px, 4vw, 40px) 0; */
+  padding: clamp(1.5rem, 4vw, 2.5rem) clamp(1rem, 3vw, 2rem);
+  background: #ffffff;
+  border-radius: clamp(14px, 2vw, 22px);
+  /* box-shadow: 0 25px 60px -20px rgba(9, 92, 112, 0.35), 0 8px 20px -10px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(14, 165, 233, 0.08); */
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: center;
+  justify-items: center;
+}
+
+.stat-item {
+  text-align: center;
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+  transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-5px);
+}
+
+.stat-number {
+  font-size: clamp(1.5rem, 3.6vw, 2.4rem);
+  font-weight: 700;
+  color: #0ea5e9;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat-label {
+  font-size: clamp(0.65rem, 1.5vw, 0.85rem);
+  font-weight: 600;
+  color: #1e293b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* breathing room so whatever section comes after the card isn't flush against it */
+.stats-section {
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,343 @@
+/* ==========================================================================
+   Our Company section — design tokens (falls back to sane defaults if the
+   global :root tokens from Navbar.css aren't loaded on this page).
+   ========================================================================== */
+.company-section {
+  --cs-primary: var(--primary-color, #0d7a93);
+  --cs-primary-dark: var(--primary-dark, #095c70);
+  --cs-accent-yellow: var(--primary-light, #e7d03c);
+  --cs-accent-green: #4bb37f;
+  --cs-heading: var(--accent-color, #16233a);
+  --cs-body: #5b6472;
+  --cs-border: rgba(15, 30, 45, 0.08);
+  --cs-shadow: 0 16px 36px rgba(15, 30, 45, 0.08);
+  --cs-radius: 18px;
+
+  background: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: clamp(28px, 5vw, 10px) 0;
+  overflow: hidden;
+}
+
+.company-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 40px);
+  display: grid;
+  /* Image column ab chhoti, content column zyada space leta hai */
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+/* ==========================================================================
+   Media column — photo + floating stat card (compact size)
+   ========================================================================== */
+.company-media {
+  position: relative;
+  width: 100%;
+  max-width: 380px; /* image ka max size lock */
+}
+
+.company-image-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3.4; /* height thodi kam */
+  border-radius: var(--cs-radius);
+  overflow: hidden;
+  background: linear-gradient(135deg, #eef3f4, #e3ecee);
+  box-shadow: var(--cs-shadow);
+}
+
+.company-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.company-stat-card {
+  position: absolute;
+  right: clamp(-10px, -1.5vw, 16px);
+  bottom: clamp(-20px, -2vw, -22px);
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(15, 30, 45, 0.14);
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 100px;
+}
+
+.company-stat-number {
+  color: var(--cs-primary);
+  font-size: clamp(18px, 1.8vw, 22px);
+  font-weight: 800;
+  line-height: 1;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.company-stat-label {
+  color: var(--cs-body);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   Content column — compact, premium typography
+   ========================================================================== */
+.company-content {
+  min-width: 0;
+}
+
+.company-eyebrow {
+  color: var(--cs-primary);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin: 0 0 10px 0;
+}
+
+.company-heading {
+  margin: 0 0 14px 0;
+  color: var(--cs-heading);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(19px, 2.4vw, 23px);
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.company-heading-accent {
+  background: linear-gradient(
+    90deg,
+    var(--cs-primary) 0%,
+    var(--cs-accent-green) 55%,
+    var(--cs-accent-yellow) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.company-description {
+  margin: 0 0 clamp(18px, 2vw, 26px) 0;
+  color: var(--cs-body);
+  font-size: clamp(12.5px, 0.95vw, 14px);
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* ---- Segment cards -------------------------------------------------------- */
+.company-segments {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: clamp(18px, 2vw, 26px);
+}
+
+.segment-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 12px;
+  border: 1px solid var(--cs-border);
+  border-radius: 12px;
+  background: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.segment-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(13, 122, 147, 0.12);
+  border-color: rgba(13, 122, 147, 0.25);
+}
+
+.segment-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(13, 122, 147, 0.08);
+  color: var(--cs-primary);
+  font-size: 14px;
+}
+
+.segment-label {
+  font-weight: 700;
+  font-size: 12.5px;
+  color: var(--cs-heading);
+}
+
+/* ---- CTA link -------------------------------------------------------------- */
+.company-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--cs-primary);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.company-cta-icon {
+  font-size: 11px;
+  transition: transform 0.25s ease;
+}
+
+.company-cta:hover {
+  color: var(--cs-primary-dark);
+}
+
+.company-cta:hover .company-cta-icon {
+  transform: translateX(4px);
+}
+
+.company-cta:focus-visible {
+  outline: 2px solid var(--cs-primary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   Responsive breakpoints — 320px through 4K
+   ========================================================================== */
+
+/* Large desktop */
+@media (min-width: 1600px) {
+  .company-container {
+    max-width: 1500px;
+  }
+  .company-media {
+    max-width: 420px;
+  }
+}
+
+/* Tablet landscape */
+@media (max-width: 1200px) {
+  .company-container {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 40px;
+  }
+  .company-media {
+    max-width: 340px;
+  }
+  .company-stat-card {
+    right: 10px;
+    bottom: -18px;
+    padding: 10px 16px;
+  }
+}
+
+/* Tablet portrait and below: stack photo above content */
+@media (max-width: 992px) {
+  .company-container {
+    grid-template-columns: 1fr;
+  }
+  .company-media {
+    max-width: 300px;
+    margin: 0 auto clamp(36px, 6vw, 48px) auto;
+  }
+  .company-content {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  .company-description {
+    max-width: none;
+  }
+}
+
+/* Small tablets */
+@media (max-width: 768px) {
+  .company-media {
+    max-width: 260px;
+  }
+  .company-heading {
+    font-size: clamp(18px, 3.2vw, 21px);
+  }
+  .company-description {
+    font-size: 13px;
+  }
+}
+
+/* Mobile: single-column segment cards laid out as compact rows */
+@media (max-width: 560px) {
+  .company-segments {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .segment-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+  }
+  .segment-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    font-size: 13px;
+  }
+  .company-media {
+    max-width: 220px;
+  }
+  .company-stat-card {
+    right: 6px;
+    bottom: -16px;
+    padding: 8px 14px;
+    min-width: 90px;
+    border-radius: 12px;
+  }
+  .company-stat-number {
+    font-size: 18px;
+  }
+  .company-stat-label {
+    font-size: 9px;
+  }
+  .company-heading {
+    font-size: 17px;
+  }
+  .company-description {
+    font-size: 12.5px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 375px) {
+  .company-container {
+    padding: 0 16px;
+  }
+  .company-heading {
+    letter-spacing: -0.1px;
+  }
+  .company-stat-card {
+    position: static;
+    margin-top: 12px;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
+    width: fit-content;
+  }
+  .company-image-frame {
+    aspect-ratio: 5 / 4.2;
+  }
+  .company-media {
+    max-width: 200px;
+  }
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .segment-card,
+  .company-cta-icon {
+    transition: none;
+  }
+}
