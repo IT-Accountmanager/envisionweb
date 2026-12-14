@@ -33,15 +33,15 @@ const ContactSection = () => {
       <div className="contact-info">
         <h2 className="contact-heading">VISIT</h2>
         <p className="contact-detail">
-          #913, Manjeera Trinity Corporate, 9th Floor,<br />
-          KPHB, Hyderabad, TS 500085
+          Uptown Cyberabad, 3rd Floor C-Block,<br />
+          100 feet Rd, Chanda naik Nagar Madhapur, Hyderabad, 500081
         </p>
 
         <h2 className="contact-heading">CALL</h2>
-        <p className="contact-detail">+91 9063906314</p>
+        <p className="contact-detail">+91 8688974350</p>
 
         <h2 className="contact-heading">EMAIL</h2>
-        <p className="contact-detail">info@envision.com</p>
+        <p className="contact-detail">info@envisionis-group.com</p>
 
         {/* Map placeholder - you can embed an actual map if needed */}
         <div className="map-placeholder">
@@ -49,7 +49,7 @@ const ContactSection = () => {
             <span role="img" aria-label="map">📍</span> Envision Group - Hyderabad
           </p>
           <p className="map-sub">
-            Manjeera Trinity Corporate, KPHB
+            Uptown Cyberabad, 3rd Floor C-Block, 100 feet Rd, Chanda naik Nagar Madhapur
           </p>
           <p className="map-credit">
             Report a problem | OpenStreetMap contributors

@@ -242,7 +242,7 @@
 //             <div style={styles.infoContent}>
 //               <h4 style={styles.infoTitle}>MAAMAA'S HOUSE - Kukatpally</h4>
 //               <p style={styles.infoTexts}>
-//               Flat No. 114,  MAAMAA`S HOUSE  beside Manjeera Trinity Corporate, JNTU -3, Kukatpally, Hyderabad, Telangana 500072 
+//               Uptown Cyberabad, 3rd Floor C-Block, 100 feet Rd, Chanda naik Nagar Madhapur, Hyderabad, 500081
 //               </p>
 //             </div>
 //           </div>

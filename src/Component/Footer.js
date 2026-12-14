@@ -641,12 +641,12 @@ const Footer = () => {
             <IoCall />
             <div>
               <div className="chat-call-label">Call us directly</div>
-              <a href="tel:+919063906314" className="chat-call-number">
-                +91 90639 06314
+              <a href="tel:+918688974350" className="chat-call-number">
+                +91 8688974350
               </a>
             </div>
           </div>
-          <a href="tel:+919063906314" className="chat-call-btn">
+          <a href="tel:+918688974350" className="chat-call-btn">
             <IoCall /> Call Now
           </a>
         </div>
@@ -685,7 +685,7 @@ const Footer = () => {
           </div>
           <div className="chat-footer-note">
             Connect with us on{" "}
-            <a href="https://wa.me/919063906314" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/918688974350" target="_blank" rel="noopener noreferrer">
               WhatsApp
             </a>{" "}
             for faster response
@@ -703,20 +703,20 @@ const Footer = () => {
             <div className="footer-address-box">
               <span className="footer-address-title">ENVISION GROUP — HYDERABAD</span>
               <div className="footer-address-text">
-                #913, Manjeera Trinity Corporate, 9th Floor,
+                Uptown Cyberabad, 3rd Floor C-Block,
                 <br />
-                Office No.913, KPHB, Hyderabad,
+                100 feet Rd, Chanda naik Nagar Madhapur,
                 <br />
-                Telangana, India - 500085
+                Hyderabad, 500081
               </div>
 
               <div className="footer-contact-row">
                 <MdPhone />
-                <a href="tel:+919063906314">+91 90639 06314</a>
+                <a href="tel:+918688974350">+91 86889 74350</a>
               </div>
               <div className="footer-contact-row">
                 <MdEmail />
-                <a href="mailto:info@envision.com">info@envision.com</a>
+                <a href="mailto:info@envisionis-group.com">info@envisionis-group.com</a>
               </div>
             </div>
 
